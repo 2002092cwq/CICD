@@ -1,0 +1,10 @@
+// 输入 @/ 时自动显示当前文件夹
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src"]
+}
