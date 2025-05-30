@@ -1,8 +1,9 @@
 import { createApp } from "vue";
 import App from "./App.vue";
-import "./index.css";
-
+import "@/style/common.scss";
 import router from "./router";
+
+// element-plus
 import * as ElementPlusIconsVue from "@element-plus/icons-vue";
 import zhCn from "element-plus/es/locale/lang/zh-cn";
 import ElementPlus from "element-plus";
