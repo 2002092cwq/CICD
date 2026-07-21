@@ -1,0 +1,26 @@
+{
+    "name": "jump",
+    "description": "mock",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "nodemon server_uxop.js"
+    },
+    "devDependencies": {
+        "concurrently": "^7.1.0",
+        "koa": "^2.13.1",
+        "koa-body": "^4.2.0",
+        "koa-bodyparser": "^4.3.0",
+        "koa-range": "^0.3.0",
+        "koa-router": "^10.0.0",
+        "koa-static": "^5.0.0",
+        "koa-websocket": "^7.0.0",
+        "koa2-cors": "^2.0.6",
+        "lodash": "^4.17.21",
+        "moment": "^2.29.4",
+        "nodemon": "^2.0.22"
+    },
+    "dependencies": {
+        "jsonwebtoken": "^9.0.2"
+    }
+}
