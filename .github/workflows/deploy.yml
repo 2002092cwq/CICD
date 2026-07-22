@@ -1,10 +1,13 @@
+# 前端部署
 name: Frontend Deploy
 
+# 触发条件
 on:
   push:
     branches:
       - master
 
+# 任务
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
